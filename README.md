@@ -13,7 +13,7 @@ The SHIPx86 is a small [LattePanda Iota](https://www.dfrobot.com/product-2989.ht
 This repo contains...
 
 * `automon` - The code to automatically monitor and run carts. Pull this repo down and run `./install.sh` on the Iota and it should install it into the background.
-* `cart_reader` - The files required to manufacture the USB SD card reader PCB. Note that the 40-pin edge connector will need to be bought and soldered seperately. (see parts list).
+* `cart_reader` - The files required to manufacture the USB SD card reader PCB. Note that the 40-pin edge connector will need to be bought and soldered separately. (see parts list).
 * `carts` - The files required to manufacture a cart PCB and an STL for the plastic cover. These should be made of **1mm thick PCBs** to ensure a soft but stable fit.
 * `case` - The STLs for the device case.
 * `case_pcb` - The files required to manufacture the internal PCBs used in the case.
